@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover events and activities at Campus Connect.">
+    <title>Campus Connect</title>
+    <link rel="stylesheet" href="styles (2).css">
+</head>
+<body>
+    <header>
+        <h1>Campus Connect</h1>
+        <p>Find your next campus experience.</p>
+    </header>
+    <nav aria-label="Primary navigation">
+        <a href="#events">Events</a>
+        <a href="#signup">Sign Up</a>
+    </nav>
+    <main>
+        <section id="events" aria-labelledby="events-heading">
+            <h2 id="events-heading">Upcoming Events</h2>
+            <div class="event-list">
+                <article class="event-card">
+                    <h3>Game Night</h3>
+                    <p>Student Union</p>
+                </article>
+                <article class="event-card">
+                    <h3>Career Workshop</h3>
+                    <p>Library</p>
+                </article>
+                <article class="event-card">
+                    <h3>STEM Club Meetup</h3>
+                    <p>Science Center</p>
+                </article>
+            </div>
+            <button id="details-button" type="button" aria-controls="details" aria-expanded="false">Show event details</button>
+            <p id="details" hidden>All events are free for students. Bring your student ID.</p>
+        </section>
+        <section id="signup" aria-labelledby="signup-heading">
+            <h2 id="signup-heading">Express Your Interest</h2>
+            <form id="interest-form" novalidate>
+                <label for="student-name">Name</label>
+                <input id="student-name" name="name" type="text" autocomplete="name" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+
+                <label for="event">Select an event</label>
+                <select id="event" name="event" required>
+                    <option value="">Choose an event</option>
+                    <option value="Game Night">Game Night</option>
+                    <option value="Career Workshop">Career Workshop</option>
+                    <option value="STEM Club Meetup">STEM Club Meetup</option>
+                </select>
+
+                <button type="submit">Submit interest</button>
+            </form>
+            <p id="message" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+    <footer><p>Campus Connect | Student activities demo</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
